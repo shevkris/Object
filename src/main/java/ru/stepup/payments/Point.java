@@ -9,6 +9,14 @@ public class Point implements Cloneable {
         this.y = y;
     }
 
+    public int getY() {
+        return y;
+    }
+
+    public int getX() {
+        return x;
+    }
+
     @Override
     public String toString() {
         return "{" + x + ", " + y + "}";
